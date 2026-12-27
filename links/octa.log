@@ -1,0 +1,11 @@
+PASS signs 144 branches including root 863 orbits 5 sizes [8, 16, 24, 48, 48]
+24 +-+----++-+-++-+++-+---++---+---+--
+48 +-+----++-+-++-+++-+---++---+---+-+
+48 +-+----++-+-++-+++-+---++---+--++-+
+16 +-+----++-+-++-+++-+---++---++-++-+
+8 +-++---++-+-++-+++-+---++---+---+-+
+integer witness checked, minimum absolute minor 4228
+integer witness checked, minimum absolute minor 221
+integer witness checked, minimum absolute minor 3789
+integer witness checked, minimum absolute minor 252
+integer witness checked, minimum absolute minor 197

@@ -1,0 +1,6 @@
+b 3 templates 140
+b 4 templates 120
+b 5 templates 45
+sphere 1 roots 45 secs 0.0236268 nodes 1/135 135/11690 11690/15242 8394/556 214/0 0/0 0/0 0/0  raw 0 pass 0 rep 0
+sphere 2 roots 45 secs 0.0510793 nodes 2/270 270/13359 13359/15896 8733/619 214/0 0/0 0/0 0/0  raw 0 pass 0 rep 0
+DONE n=9 h=7 spheres 2 total 0 secs 0.0831107

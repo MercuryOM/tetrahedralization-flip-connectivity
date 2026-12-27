@@ -1,0 +1,26 @@
+cover 7 4 0
+cover 7 5 0
+cover 7 6 0
+cover 7 7 0
+cover 8 4 0
+cover 8 5 0
+cover 8 6 0
+cover 8 7 0
+cover 8 8 0
+cover 9 4 0
+cover 9 5 0
+cover 9 6 0
+cover 9 7 0
+cover 9 8 0
+cover 9 9 0
+cover 10 4 41
+cover 10 5 23
+cover 10 6 27
+cover 10 7 11
+cover 10 8 9
+cover 10 9 8
+cover 10 10 33
+PASS all 152 records by relabeling
+legacy 9 ready 52 remaining 0
+legacy 10 ready 84838 remaining 152
+PASS archived cover difference empty

@@ -1,0 +1,6 @@
+b 3 templates 1242
+b 4 templates 1261
+b 5 templates 740
+b 6 templates 220
+sphere 1 roots 1261 secs 60.3125 nodes 1/1261 1261/3700026 3700026/99591852 60600809/173239609 58940152/20712405 4989624/0  raw 3637296 pass 186 rep 23
+DONE n=10 h=5 spheres 1 total 23 secs 60.34

@@ -1,0 +1,8 @@
+hull 4 realized 25 excluded 16
+hull 5 realized 11 excluded 12
+hull 6 realized 9 excluded 18
+hull 7 realized 0 excluded 11
+hull 8 realized 0 excluded 9
+hull 9 realized 0 excluded 8
+hull 10 realized 0 excluded 33
+PASS 45 realizations, 107 exclusions via 20508 RUP steps

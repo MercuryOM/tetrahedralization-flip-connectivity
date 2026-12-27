@@ -1,3 +1,15 @@
+# Geometric flips: structural restrictions and a ten-site refinement
+
+**MercuryOM · Research candidate · Not peer reviewed**
+
+Proposed restrictions on minimal counterexamples and a single-star reduction through ten sites. General connectivity is open here. Run python -B replay.py to check the supplied finite data only.
+
+[Proof notes and supporting materials](links/) in Chinese. References to earlier internal experiments may point outside this snapshot. No priority claim. AI systems contributed substantially to discovery, proofs, code, drafting and checks. Original work © MercuryOM. All rights reserved.
+
+---
+
+## Earlier work
+
 # Geometric flips of full tetrahedralizations
 
 MercuryOM · Research drafts with reproducible finite checks
